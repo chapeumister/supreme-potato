@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#062d59"/>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="#fffaf2"/>
+  <circle cx="54" cy="64" r="28" fill="none" stroke="#55bdf0" stroke-width="16" stroke-linecap="round" stroke-dasharray="134 58" transform="rotate(18 54 64)"/>
+  <path d="M50 40c8 1 14 5 18 12l-11 6c-2-3-5-5-9-6l2-12Z" fill="#99cb43"/>
+  <path d="M64 60h26c7 0 12 5 12 12s-5 12-12 12H64z" fill="#ffb72f"/>
+  <path d="M46 84c10 6 24 6 34 0l7 10c-14 9-34 9-48 0Z" fill="#55bdf0"/>
+  <circle cx="94" cy="34" r="18" fill="#f45a2a"/>
+  <text x="94" y="30" font-family="IBM Plex Sans, Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle" fill="#fffaf2">na</text>
+  <text x="94" y="42" font-family="Fredoka, Arial Rounded MT Bold, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#fffaf2">URI</text>
+</svg>
